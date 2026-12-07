@@ -1,0 +1,34 @@
+{
+  "newMoon": {
+    "name": "New Moon",
+    "text": "The sky is dark, but this darkness is the quiet of a beginning. It is time to plant the seeds of new intentions; write today's wish down on paper."
+  },
+  "waxingCrescent": {
+    "name": "Waxing Crescent",
+    "text": "A thin crescent has appeared, and your intentions are beginning to sprout. Take small but steady steps; the universe is watching."
+  },
+  "firstQuarter": {
+    "name": "First Quarter",
+    "text": "Half of the Moon is lit, and the moment of decision has come. The obstacles before you are there to test how much you truly want it."
+  },
+  "waxingGibbous": {
+    "name": "Waxing Gibbous",
+    "text": "The Moon grows toward full, and your efforts are ripening too. Review your plans and add the final touches; they are about to bear fruit."
+  },
+  "fullMoon": {
+    "name": "Full Moon",
+    "text": "The Moon is in the sky with all her light, and feelings are at their brightest. Celebrate what has been completed, and release tonight whatever has become a burden."
+  },
+  "waningGibbous": {
+    "name": "Waning Gibbous",
+    "text": "After the full moon comes a time of gratitude. Take in what you have learned, and share your wisdom with those you love."
+  },
+  "lastQuarter": {
+    "name": "Last Quarter",
+    "text": "The Moon has shrunk to half; it is a time for letting go and forgiving. Gently step away from the habits that do not serve you."
+  },
+  "waningCrescent": {
+    "name": "Balsamic Moon",
+    "text": "The last thin crescent; the resting time of the cycle. Do not tire yourself, listen to your dreams; a new beginning is very near."
+  }
+}

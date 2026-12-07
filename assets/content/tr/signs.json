@@ -1,0 +1,206 @@
+{
+  "aries": {
+    "planet": "Mars",
+    "luckyColor": "Kırmızı",
+    "luckyNumber": 9,
+    "luckyStone": "Elmas",
+    "about": "Koç, burç kuşağının ilk kıvılcımıdır; siz de hayata hep ilk adımı atan taraf olarak gelmişsiniz. Cesaretiniz yolları açar, heyecanınız çevrenizdekileri peşinizden sürükler. Yeter ki aceleniz, kalbinizin söylediklerini dinlemenize engel olmasın.",
+    "strengths": [
+      "Cesur ve atılgan",
+      "Dürüst ve açık sözlü",
+      "Enerjik ve öncü"
+    ],
+    "weaknesses": [
+      "Sabırsız",
+      "Çabuk parlayan",
+      "Başladığını yarım bırakabilen"
+    ]
+  },
+  "taurus": {
+    "planet": "Venüs",
+    "luckyColor": "Yeşil",
+    "luckyNumber": 6,
+    "luckyStone": "Zümrüt",
+    "about": "Boğa, toprağın sabrını ve Venüs'ün zarafetini birlikte taşır. Siz güzel olanı yavaş yavaş, emin adımlarla kurarsınız ve kurduğunuz şey kolay kolay yıkılmaz. Kalbinizi zor açarsınız ama bir kez açtığınızda sadakatinizin sınırı yoktur.",
+    "strengths": [
+      "Sadık ve güvenilir",
+      "Sabırlı ve kararlı",
+      "Güzellikten anlayan"
+    ],
+    "weaknesses": [
+      "İnatçı",
+      "Değişime direnen",
+      "Konforundan vazgeçemeyen"
+    ]
+  },
+  "gemini": {
+    "planet": "Merkür",
+    "luckyColor": "Sarı",
+    "luckyNumber": 5,
+    "luckyStone": "Akik",
+    "about": "İkizler, Merkür'ün hızlı kanatlarıyla dünyayı dolaşan meraklı bir ruhtur. Siz bir sohbette on kapı açar, her birinin ardında yeni bir şey bulursunuz. Zihninizin bu canlılığı en büyük hazinenizdir; yeter ki bazen tek bir kapıda durmayı da bilin.",
+    "strengths": [
+      "Zeki ve meraklı",
+      "Konuşkan ve esprili",
+      "Uyum sağlayan"
+    ],
+    "weaknesses": [
+      "Kararsız",
+      "Çabuk sıkılan",
+      "Dağınık"
+    ]
+  },
+  "cancer": {
+    "planet": "Ay",
+    "luckyColor": "Gümüş",
+    "luckyNumber": 2,
+    "luckyStone": "İnci",
+    "about": "Yengeç, Ay'ın şefkatli ışığıyla yönetilen bir yuvadır. Siz sevdiklerinizi kanatlarınızın altına alır, onların derdini kendi derdiniz bilirsiniz. Sert kabuğunuzun altında incecik bir kalp vardır; onu koruyun ama dünyadan da saklamayın.",
+    "strengths": [
+      "Şefkatli ve koruyucu",
+      "Sezgileri güçlü",
+      "Sadık ve vefalı"
+    ],
+    "weaknesses": [
+      "Alıngan",
+      "Geçmişe takılan",
+      "Ruh hâli dalgalı"
+    ]
+  },
+  "leo": {
+    "planet": "Güneş",
+    "luckyColor": "Altın sarısı",
+    "luckyNumber": 1,
+    "luckyStone": "Yakut",
+    "about": "Aslan, Güneş'in çocuğudur; girdiği her ortamı ısıtır ve aydınlatır. Siz cömert kalbinizle sevdiklerinize ışık saçar, onların da parlamasını istersiniz. Gururunuz sizi ayakta tutar; yalnızca alkış olmadığında da değerli olduğunuzu unutmayın.",
+    "strengths": [
+      "Cömert ve sıcak",
+      "Kendine güvenen",
+      "Yaratıcı ve lider ruhlu"
+    ],
+    "weaknesses": [
+      "Gururlu",
+      "İlgi bekleyen",
+      "İnatçı"
+    ]
+  },
+  "virgo": {
+    "planet": "Merkür",
+    "luckyColor": "Lacivert",
+    "luckyNumber": 5,
+    "luckyStone": "Safir",
+    "about": "Başak, ayrıntıların içindeki düzeni gören dikkatli bir gözdür. Siz başkalarının kaçırdığını fark eder, dağınık olanı sessizce toparlarsınız. Yardımseverliğiniz derindir; kendinize de başkalarına gösterdiğiniz şefkati göstermeyi öğrendiğinizde yükünüz hafifler.",
+    "strengths": [
+      "Titiz ve çalışkan",
+      "Analitik düşünen",
+      "Yardımsever"
+    ],
+    "weaknesses": [
+      "Mükemmeliyetçi",
+      "Fazla eleştirel",
+      "Kaygıya yatkın"
+    ]
+  },
+  "libra": {
+    "planet": "Venüs",
+    "luckyColor": "Pembe",
+    "luckyNumber": 6,
+    "luckyStone": "Opal",
+    "about": "Terazi, Venüs'ün denge ve uyum arayışını taşır. Siz her meselede iki tarafı da görür, kırılanı onarmak için köprüler kurarsınız. Güzelliğe ve adalete olan sevginiz sizi zarif kılar; yeter ki başkalarını memnun etmeye çalışırken kendi sesinizi kaybetmeyin.",
+    "strengths": [
+      "Diplomatik ve adil",
+      "Zarif ve uyumlu",
+      "Sosyal ve nazik"
+    ],
+    "weaknesses": [
+      "Kararsız",
+      "Çatışmadan kaçan",
+      "Onay bekleyen"
+    ]
+  },
+  "scorpio": {
+    "planet": "Plüton",
+    "luckyColor": "Bordo",
+    "luckyNumber": 8,
+    "luckyStone": "Topaz",
+    "about": "Akrep, derin suların ve dönüşümün burcudur. Siz yüzeyle yetinmez, her şeyin özüne inmek istersiniz; sezgileriniz çoğu zaman sözlerden önce konuşur. Tutkunuz da sadakatiniz de bütündür; küllerinizden yeniden doğma gücünüz hep içinizdedir.",
+    "strengths": [
+      "Tutkulu ve kararlı",
+      "Sezgisi keskin",
+      "Sadık ve derin"
+    ],
+    "weaknesses": [
+      "Kıskanç",
+      "Kolay affetmeyen",
+      "Sır saklayan"
+    ]
+  },
+  "sagittarius": {
+    "planet": "Jüpiter",
+    "luckyColor": "Mor",
+    "luckyNumber": 3,
+    "luckyStone": "Turkuaz",
+    "about": "Yay, ufka doğru fırlatılmış bir ok gibidir; Jüpiter ona genişlik ve iyimserlik verir. Siz yeni yerler, yeni fikirler ve yeni insanlarla beslenir, hayatın anlamını yolda ararsınız. Neşeniz bulaşıcıdır; özgürlüğünüzü severken verdiğiniz sözleri de yolunuza katmayı unutmayın.",
+    "strengths": [
+      "İyimser ve neşeli",
+      "Maceraperest",
+      "Dürüst ve geniş görüşlü"
+    ],
+    "weaknesses": [
+      "Sabırsız",
+      "Fazla doğrudan",
+      "Bağlanmaktan çekinen"
+    ]
+  },
+  "capricorn": {
+    "planet": "Satürn",
+    "luckyColor": "Kahverengi",
+    "luckyNumber": 8,
+    "luckyStone": "Lal taşı",
+    "about": "Oğlak, Satürn'ün sabrıyla dağın zirvesine adım adım tırmanan bir yolcudur. Siz hedefinizi bir kez koydunuz mu, yorulsanız da yoldan dönmezsiniz. Ciddiyetinizin altında ince bir mizah ve sıcak bir kalp saklıdır; onları göstermekten çekinmeyin.",
+    "strengths": [
+      "Disiplinli ve sorumlu",
+      "Sabırlı ve hırslı",
+      "Güvenilir"
+    ],
+    "weaknesses": [
+      "Fazla ciddi",
+      "Kontrolcü",
+      "Duygularını saklayan"
+    ]
+  },
+  "aquarius": {
+    "planet": "Uranüs",
+    "luckyColor": "Turkuaz mavisi",
+    "luckyNumber": 4,
+    "luckyStone": "Ametist",
+    "about": "Kova, geleceği bugünden gören özgün bir zihindir. Siz kalabalığın yolundan değil, kendi doğrularınızdan yürür, insanlığın iyiliği için hayaller kurarsınız. Bağımsızlığınız değerlidir; yakınlarınıza duygularınızı da fikirleriniz kadar cömertçe açtığınızda bağlarınız güçlenir.",
+    "strengths": [
+      "Özgün ve yenilikçi",
+      "İnsancıl",
+      "Bağımsız düşünen"
+    ],
+    "weaknesses": [
+      "Mesafeli",
+      "İnatçı",
+      "Öngörülemeyen"
+    ]
+  },
+  "pisces": {
+    "planet": "Neptün",
+    "luckyColor": "Deniz yeşili",
+    "luckyNumber": 7,
+    "luckyStone": "Akuamarin",
+    "about": "Balık, burç kuşağının son halkası; okyanus kadar derin bir ruhtur. Siz başkalarının acısını kendi kalbinizde duyar, rüyalarınızla görünmeyeni hissedersiniz. Hayal gücünüz bir hazinedir; ona ayaklarınızı yerden kesmeyecek sınırlar çizdiğinizde en güzel hâlinize ulaşırsınız.",
+    "strengths": [
+      "Şefkatli ve anlayışlı",
+      "Hayal gücü zengin",
+      "Sezgisi güçlü"
+    ],
+    "weaknesses": [
+      "Kaçışa yatkın",
+      "Fazla hassas",
+      "Sınır koymakta zorlanan"
+    ]
+  }
+}

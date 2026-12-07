@@ -1,0 +1,34 @@
+{
+  "newMoon": {
+    "name": "Yeni Ay",
+    "text": "Gökyüzü karanlık, ama bu karanlık bir başlangıcın sessizliğidir. Yeni niyetler için tohum ekme zamanı; içinizden geçen dileği bugün bir kâğıda yazın."
+  },
+  "waxingCrescent": {
+    "name": "Büyüyen Hilal",
+    "text": "İnce bir hilal belirdi; niyetleriniz filizlenmeye başlıyor. Küçük ama kararlı adımlar atın, evren sizi izliyor."
+  },
+  "firstQuarter": {
+    "name": "İlk Dördün",
+    "text": "Ay'ın yarısı aydınlandı; karar anı geldi. Önünüze çıkan engeller, ne kadar istediğinizi sınamak için orada."
+  },
+  "waxingGibbous": {
+    "name": "Şişkin Ay",
+    "text": "Ay dolunaya doğru büyüyor, emekleriniz de olgunlaşıyor. Planlarınızı gözden geçirin, son rötuşları yapın; meyve vermek üzere."
+  },
+  "fullMoon": {
+    "name": "Dolunay",
+    "text": "Ay bütün ışığıyla gökte; duygular da en parlak hâlinde. Tamamlanan şeyleri kutlayın, size artık yük olanı bu gece serbest bırakın."
+  },
+  "waningGibbous": {
+    "name": "Küçülen Ay",
+    "text": "Dolunayın ardından şükran zamanı. Öğrendiklerinizi sindirin, bildiklerinizi sevdiklerinizle paylaşın."
+  },
+  "lastQuarter": {
+    "name": "Son Dördün",
+    "text": "Ay yarıya indi; vedalaşma ve affetme zamanı. Size iyi gelmeyen alışkanlıklardan nazikçe uzaklaşın."
+  },
+  "waningCrescent": {
+    "name": "Balzamik Ay",
+    "text": "Son ince hilal; döngünün dinlenme vakti. Kendinizi yormayın, rüyalarınıza kulak verin; yeni başlangıç çok yakın."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "horoscopeapp-11166",
+          "appId": "1:443579911298:android:1925bc045bf10cbbb0389b",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "horoscopeapp-11166",
+          "configurations": {
+            "android": "1:443579911298:android:1925bc045bf10cbbb0389b"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "rules": "firestore.rules"
+  }
+}

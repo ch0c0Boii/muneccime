@@ -1,0 +1,14 @@
+rules_version = '2';
+
+// Each user may read and write only their own data:
+// the users/{uid} document and everything under it (e.g. readings).
+// Everything else stays closed.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // With rules_version 2, {rest=**} also matches zero segments,
+    // so this covers users/{uid} itself too.
+    match /users/{uid}/{rest=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "aries": {
+    "planet": "Mars",
+    "luckyColor": "Red",
+    "luckyNumber": 9,
+    "luckyStone": "Diamond",
+    "about": "Aries is the first spark of the zodiac, and you came into life as the one who takes the first step. Your courage opens roads, and your enthusiasm carries others along behind you. Only let your haste never stop you from hearing what your heart is saying.",
+    "strengths": [
+      "Brave and bold",
+      "Honest and direct",
+      "Energetic pioneer"
+    ],
+    "weaknesses": [
+      "Impatient",
+      "Quick-tempered",
+      "Leaves things half done"
+    ]
+  },
+  "taurus": {
+    "planet": "Venus",
+    "luckyColor": "Green",
+    "luckyNumber": 6,
+    "luckyStone": "Emerald",
+    "about": "Taurus carries the patience of the earth and the grace of Venus. You build beautiful things slowly and surely, and what you build does not fall easily. You open your heart with care, but once it is open, your loyalty knows no limit.",
+    "strengths": [
+      "Loyal and dependable",
+      "Patient and steady",
+      "Loves beauty"
+    ],
+    "weaknesses": [
+      "Stubborn",
+      "Resists change",
+      "Clings to comfort"
+    ]
+  },
+  "gemini": {
+    "planet": "Mercury",
+    "luckyColor": "Yellow",
+    "luckyNumber": 5,
+    "luckyStone": "Agate",
+    "about": "Gemini is a curious soul travelling the world on Mercury's quick wings. In a single conversation you open ten doors and find something new behind each one. This lively mind is your greatest treasure; just remember that sometimes it is worth staying at one door.",
+    "strengths": [
+      "Clever and curious",
+      "Witty talker",
+      "Adaptable"
+    ],
+    "weaknesses": [
+      "Indecisive",
+      "Easily bored",
+      "Scattered"
+    ]
+  },
+  "cancer": {
+    "planet": "Moon",
+    "luckyColor": "Silver",
+    "luckyNumber": 2,
+    "luckyStone": "Pearl",
+    "about": "Cancer is a home ruled by the Moon's tender light. You take your loved ones under your wing and carry their worries as your own. Under your hard shell beats a delicate heart; protect it, but do not hide it from the world.",
+    "strengths": [
+      "Caring and protective",
+      "Strong intuition",
+      "Loyal and faithful"
+    ],
+    "weaknesses": [
+      "Touchy",
+      "Dwells on the past",
+      "Moody"
+    ]
+  },
+  "leo": {
+    "planet": "Sun",
+    "luckyColor": "Gold",
+    "luckyNumber": 1,
+    "luckyStone": "Ruby",
+    "about": "Leo is a child of the Sun, warming and lighting every room it enters. With your generous heart you shine on those you love and want them to shine too. Your pride keeps you standing; just remember you are precious even when no one is applauding.",
+    "strengths": [
+      "Generous and warm",
+      "Self-confident",
+      "Creative leader"
+    ],
+    "weaknesses": [
+      "Proud",
+      "Craves attention",
+      "Stubborn"
+    ]
+  },
+  "virgo": {
+    "planet": "Mercury",
+    "luckyColor": "Navy blue",
+    "luckyNumber": 5,
+    "luckyStone": "Sapphire",
+    "about": "Virgo is a careful eye that sees the order hidden in the details. You notice what others miss and quietly put the scattered pieces back together. Your kindness runs deep; when you learn to show yourself the same care you give others, your load grows lighter.",
+    "strengths": [
+      "Thorough and hard-working",
+      "Analytical",
+      "Helpful"
+    ],
+    "weaknesses": [
+      "Perfectionist",
+      "Overly critical",
+      "Prone to worry"
+    ]
+  },
+  "libra": {
+    "planet": "Venus",
+    "luckyColor": "Pink",
+    "luckyNumber": 6,
+    "luckyStone": "Opal",
+    "about": "Libra carries Venus's search for balance and harmony. You see both sides of every matter and build bridges to mend what is broken. Your love of beauty and fairness makes you graceful; just do not lose your own voice while trying to please others.",
+    "strengths": [
+      "Diplomatic and fair",
+      "Graceful and easy-going",
+      "Sociable and kind"
+    ],
+    "weaknesses": [
+      "Indecisive",
+      "Avoids conflict",
+      "Seeks approval"
+    ]
+  },
+  "scorpio": {
+    "planet": "Pluto",
+    "luckyColor": "Burgundy",
+    "luckyNumber": 8,
+    "luckyStone": "Topaz",
+    "about": "Scorpio is the sign of deep waters and transformation. You are never content with the surface; you want to reach the heart of everything, and your intuition often speaks before words do. Your passion and your loyalty are whole, and the power to rise again from your ashes is always within you.",
+    "strengths": [
+      "Passionate and determined",
+      "Sharp intuition",
+      "Loyal and deep"
+    ],
+    "weaknesses": [
+      "Jealous",
+      "Slow to forgive",
+      "Secretive"
+    ]
+  },
+  "sagittarius": {
+    "planet": "Jupiter",
+    "luckyColor": "Purple",
+    "luckyNumber": 3,
+    "luckyStone": "Turquoise",
+    "about": "Sagittarius is an arrow shot toward the horizon, given breadth and hope by Jupiter. New places, new ideas and new people feed you, and you look for life's meaning on the road. Your joy is contagious; while you love your freedom, remember to take your promises along on the journey.",
+    "strengths": [
+      "Optimistic and cheerful",
+      "Adventurous",
+      "Honest and open-minded"
+    ],
+    "weaknesses": [
+      "Impatient",
+      "Too blunt",
+      "Wary of commitment"
+    ]
+  },
+  "capricorn": {
+    "planet": "Saturn",
+    "luckyColor": "Brown",
+    "luckyNumber": 8,
+    "luckyStone": "Garnet",
+    "about": "Capricorn is a traveller who climbs to the mountain top step by step with Saturn's patience. Once you set a goal, you do not turn back, however tired you are. Beneath your seriousness hide a fine sense of humour and a warm heart; do not be shy to show them.",
+    "strengths": [
+      "Disciplined and responsible",
+      "Patient and ambitious",
+      "Reliable"
+    ],
+    "weaknesses": [
+      "Too serious",
+      "Controlling",
+      "Hides feelings"
+    ]
+  },
+  "aquarius": {
+    "planet": "Uranus",
+    "luckyColor": "Turquoise blue",
+    "luckyNumber": 4,
+    "luckyStone": "Amethyst",
+    "about": "Aquarius is an original mind that sees tomorrow today. You walk by your own truths rather than the crowd's path, and you dream for the good of all people. Your independence is precious; when you share your feelings as generously as your ideas, your bonds grow stronger.",
+    "strengths": [
+      "Original and inventive",
+      "Humanitarian",
+      "Independent thinker"
+    ],
+    "weaknesses": [
+      "Distant",
+      "Stubborn",
+      "Unpredictable"
+    ]
+  },
+  "pisces": {
+    "planet": "Neptune",
+    "luckyColor": "Sea green",
+    "luckyNumber": 7,
+    "luckyStone": "Aquamarine",
+    "about": "Pisces, the last link of the zodiac, is a soul as deep as the ocean. You feel others' pain in your own heart and sense the unseen through your dreams. Your imagination is a treasure; when you give it limits that keep your feet on the ground, you reach your most beautiful self.",
+    "strengths": [
+      "Compassionate and understanding",
+      "Rich imagination",
+      "Strong intuition"
+    ],
+    "weaknesses": [
+      "Prone to escape",
+      "Overly sensitive",
+      "Struggles with boundaries"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+Son güncelleme: 4 Aralık 2026
+
+MüneccimE, bir öğrenci ekibinin geliştirdiği, eğlence amaçlı bir burç ve tarot uygulamasıdır. Bu metin hangi bilgilerinizi neden sakladığımızı anlatır.
+
+Topladığımız bilgiler
+• Ad soyad: profilinizde size hitap etmek için.
+• E-posta adresi: hesabınıza giriş yapabilmeniz ve şifrenizi sıfırlayabilmeniz için.
+• Doğum tarihi: burcunuzu hesaplamak için.
+• Kaydettiğiniz tarot okumaları: yalnızca kart numaraları, konumları ve kayıt tarihi.
+• Günlük tarot fal sayınız: günde 3 fal sınırı için yalnızca o günün tarihi ve kaç fal baktığınız.
+Şifrenizi biz göremeyiz; Firebase tarafından güvenli biçimde saklanır.
+Dil tercihiniz yalnızca telefonunuzda tutulur.
+
+Nerede saklanır
+Bilgileriniz Google Firebase hizmetlerinde (Authentication ve Cloud Firestore) saklanır. Güvenlik kuralları sayesinde her kullanıcı yalnızca kendi bilgilerini görebilir.
+
+Nasıl kullanılır
+Bilgileriniz yalnızca uygulamanın çalışması için kullanılır. Satılmaz, reklam için kullanılmaz ve üçüncü kişilerle paylaşılmaz.
+
+Bilgilerinizi silme
+Ayarlar > Hesabı sil adımlarıyla hesabınızı istediğiniz an silebilirsiniz. Bu işlem profilinizi, kayıtlı tüm okumalarınızı ve hesabınızı kalıcı olarak siler; geri alınamaz.

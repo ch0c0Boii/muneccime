@@ -1,0 +1,178 @@
+[
+  {
+    "id": 0,
+    "name": "Deli",
+    "meaning": "Önünüzde yepyeni bir yol açılıyor ve siz ilk adımı atmak üzeresiniz. Deli kartı hesapsız bir cesareti, merakı ve tertemiz bir başlangıcı anlatır. Kart size, her şeyi bilmeden de yola çıkabileceğinizi fısıldıyor. Çantanız hafif, yüreğiniz umut dolu; hayat sizi şaşırtmaya hazır. Yalnız heyecana kapılıp uçurumun kenarını gözden kaçırmayın. Biraz saflık iyidir, ama gözünüzü de açık tutun.",
+    "past": "Geçmişinizde, sonucunu bilmeden attığınız cesur bir adım görüyorum. O gün belki çılgınlık gibi görünen bu karar sizi bugünkü yolunuza çıkardı. O ilk heyecanı hâlâ içinizde taşıyorsunuz.",
+    "present": "Şu an tam bir eşikte duruyorsunuz. Yeni bir işe, yeni bir ilişkiye ya da yeni bir yere doğru adım atmanın zamanı gelmiş. Korkunuz anlaşılır, ama kartlar size \"atlayın\" diyor.",
+    "future": "Önünüzde sizi heyecanlandıracak bir başlangıç beliriyor. Beklemediğiniz bir fırsat kapınızı çalacak ve siz ona plansız ama içten bir \"evet\" diyeceksiniz. Yükünüzü hafif tutun, merakınızı yanınıza alın."
+  },
+  {
+    "id": 1,
+    "name": "Büyücü",
+    "meaning": "Masanızda ihtiyacınız olan her şey hazır duruyor, görmüyor musunuz? Büyücü; iradeyi, yeteneği ve düşünceyi eyleme dökme gücünü anlatır. Bu kart çıktığında evren size \"Elinizdekiler yeter\" der. Sözlerinizin ve niyetinizin etkisi bugünlerde her zamankinden güçlü. Odaklandığınız şey büyür, bunu unutmayın. Yalnız bu gücü yalnızca kendiniz için değil, iyilik için kullanmaya özen gösterin.",
+    "past": "Geçmişte yeteneklerinizi ilk kez gerçekten fark ettiğiniz bir an görüyorum. Bir şeyi kendi ellerinizle var ettiniz ve bu size kim olduğunuzu gösterdi. O günden kalan özgüven hâlâ sizinle.",
+    "present": "Şu an elinizdeki imkânlar sandığınızdan çok daha fazla. Bir fikri hayata geçirmek için beklediğiniz işaret işte bu kart. Konuşun, harekete geçin, başlatın.",
+    "future": "Yakında becerilerinizi göstereceğiniz bir sahne açılıyor. Bir işi, bir planı ya da bir ilişkiyi kendi iradenizle şekillendireceksiniz. Hazırlığınızı şimdiden yapın; sahne size ait olacak."
+  },
+  {
+    "id": 2,
+    "name": "Azize",
+    "meaning": "Bu kart sessizliğin ve sezginin kartıdır. Azize, perdenin ardındaki sırları bilen ama onları ancak sabredene açan bilge bir kadındır. İçinizdeki ses size bir şeyler söylüyor ve kart onu dinlemenizi istiyor. Her sorunun cevabı hemen gelmez; bazen beklemek en güçlü harekettir. Rüyalarınıza ve ilk hislerinize dikkat edin. Görünenin altında görünmeyen bir gerçek saklı olabilir.",
+    "past": "Geçmişte içgüdülerinizin sizi haklı çıkardığı bir dönem görüyorum. O zaman kimseye anlatamadığınız bir his sizi doğru yöne götürdü. Sezgilerinize güvenmeyi oradan öğrendiniz.",
+    "present": "Şu an her şeyi aceleyle çözmeye çalışmayın. Henüz bilmediğiniz bir şey var ve zamanı gelince kendiliğinden ortaya çıkacak. Sessiz kalın, gözlemleyin, içinizi dinleyin.",
+    "future": "Yaklaşan günlerde gizli kalmış bir bilgi gün yüzüne çıkacak. Bir sır, bir rüya ya da güçlü bir sezgi size yol gösterecek. O anda kalbinizin sesini mantığınızın önüne koyun."
+  },
+  {
+    "id": 3,
+    "name": "İmparatoriçe",
+    "meaning": "Bereketin, şefkatin ve bolluğun kartı önünüzde açıldı. İmparatoriçe, toprağın verimliliği gibi büyüyen, besleyen ve güzelleştiren bir gücü anlatır. Hayatınızda bir şeyler filizlenmeye hazır: bir proje, bir ilişki, belki de kendinize göstereceğiniz yeni bir özen. Bu kart size kendinizi şımartmayı, güzel olandan keyif almayı hatırlatır. Sevgiyle ilgilendiğiniz her şey çiçek açacaktır. Yalnız başkalarına verirken kendinizi tüketmemeye dikkat edin.",
+    "past": "Geçmişinizde sizi besleyen, büyüten sıcak bir el görüyorum. Bir anne, bir dost ya da sevgi dolu bir dönem sizi bugünkü kişiye dönüştürdü. O şefkatin izi hâlâ üzerinizde.",
+    "present": "Şu an emeklerinizin karşılığını almaya başladığınız bereketli bir dönemdesiniz. Kendinize ve sevdiklerinize vakit ayırın. Doğaya çıkmak, güzel bir sofra kurmak bile ruhunuza iyi gelecek.",
+    "future": "Önünüzdeki dönemde bolluk ve üretkenlik görüyorum. Ektiğiniz tohumlar yeşerecek, belki de hayatınıza yeni bir canlılık katılacak. Sabırla bekleyin, hasat yakındır."
+  },
+  {
+    "id": 4,
+    "name": "İmparator",
+    "meaning": "Düzenin, kararlılığın ve otoritenin kartı karşınızda. İmparator; sağlam temeller atan, kural koyan ve sözünün arkasında duran bir güçtür. Bu kart size hayatınızın dizginlerini ele almanızı söylüyor. Plan yapın, sınırlarınızı belirleyin ve disiplinle ilerleyin. Kaosun ortasında düzeni kuran siz olabilirsiniz. Yalnız katılık ile kararlılık arasındaki ince çizgiyi unutmayın; esneyebilen dal kırılmaz.",
+    "past": "Geçmişinizde size yön veren güçlü bir figür ya da sert ama öğretici bir dönem görüyorum. Belki bir baba, belki bir öğretmen size sorumluluğu öğretti. Bugünkü disiplininiz oradan geliyor.",
+    "present": "Şu an kontrolü elinize almanız gereken bir durumdasınız. Kararsızlığa yer yok; bir plan çizin ve ona sadık kalın. Çevrenizdekiler sizin sağlam duruşunuza güveniyor.",
+    "future": "Yakında bir sorumluluk ya da liderlik fırsatı karşınıza çıkacak. Kurduğunuz düzen size güven ve istikrar getirecek. Temelleri sağlam atarsanız uzun yıllar keyfini sürersiniz."
+  },
+  {
+    "id": 5,
+    "name": "Aziz",
+    "meaning": "Bu kart geleneklerin, öğretilerin ve bilgeliğin kartıdır. Aziz, kuşaktan kuşağa aktarılan bilgiyi ve bir öğretmenin yol göstericiliğini anlatır. Belki de bir büyüğün sözüne kulak vermenin zamanı gelmiştir. Kart, bilinen yolların bazen en güvenli yol olduğunu hatırlatıyor. Bir topluluğa, bir inanca ya da bir değere bağlılık size güç verebilir. Yine de kuralları körü körüne değil, kalbinizle tartarak izleyin.",
+    "past": "Geçmişte size değerlerinizi kazandıran bir öğretmen, bir aile büyüğü ya da bir gelenek görüyorum. Aldığınız terbiye ve öğrendikleriniz bugün kararlarınızın temelinde duruyor.",
+    "present": "Şu an deneyimli birinin tavsiyesine ihtiyacınız olabilir. Tek başınıza çözmeye çalıştığınız konuyu güvendiğiniz biriyle paylaşın. Bildik yol bu sefer doğru yol olabilir.",
+    "future": "Önünüzde öğrenmeye ya da öğretmeye dair bir dönem açılıyor. Bir eğitim, bir tören ya da resmî bir bağ hayatınıza girebilir. Bu yapı size aidiyet duygusu kazandıracak."
+  },
+  {
+    "id": 6,
+    "name": "Aşıklar",
+    "meaning": "Kalbin ve seçimlerin kartı açıldı. Aşıklar; derin bir bağı, uyumu ve iki ruhun birbirini tamamlamasını anlatır. Ama bu kart yalnızca aşk değildir, aynı zamanda önemli bir seçimi de simgeler. Kalbiniz ile değerleriniz arasında bir karar vermeniz gerekebilir. Doğru seçim, size kendiniz gibi hissettiren seçimdir. Kendinize dürüst olursanız yanılmazsınız.",
+    "past": "Geçmişinizde hayatınızın yönünü değiştiren bir bağ ya da bir seçim görüyorum. Belki bir aşk, belki derin bir dostluk sizi bugüne taşıdı. O kararın izleri hâlâ kalbinizde.",
+    "present": "Şu an bir yol ayrımındasınız ve kalbiniz bir yöne çekiyor. İlişkilerinizde açık ve samimi olmanın tam zamanı. Ne istediğinizi bilirseniz seçim kolaylaşacak.",
+    "future": "Yakında kalbinizi ısıtacak bir yakınlık görüyorum. Yeni bir aşk, var olan bir ilişkide derinleşme ya da güçlü bir ortaklık yolda olabilir. Ama karar anında değerlerinizden ödün vermeyin."
+  },
+  {
+    "id": 7,
+    "name": "Savaş Arabası",
+    "meaning": "Zafer ve irade kartı karşınızda! Savaş Arabası, zıt yönlere çeken güçleri dizginleyip tek bir hedefe süren kararlı bir yolcuyu anlatır. Bu kart çıktığında kartlar size \"Devam edin, kazanacaksınız\" der. Önünüzdeki engeller sizi durdurmaz, yalnızca gücünüzü gösterir. Odağınızı kaybetmeyin ve duygularınızın sizi savurmasına izin vermeyin. Dizginler sizin elinizde.",
+    "past": "Geçmişte zorlu bir mücadeleden alnınızın akıyla çıktığınızı görüyorum. Pes etmeyen tavrınız size önemli bir zafer kazandırdı. O kazanım bugünkü özgüveninizin kaynağı.",
+    "present": "Şu an hedefinize doğru hızla ilerliyorsunuz. Kararlılığınızı koruyun, yan yollara sapmayın. İçinizdeki çelişkileri bir kenara bırakırsanız hiçbir şey sizi durduramaz.",
+    "future": "Önünüzde zaferle bitecek bir yolculuk görüyorum. Bu bir yer değiştirme, bir yarış ya da kazanılacak bir hak olabilir. Disiplininizi korursanız sonuç sizden yana olacak."
+  },
+  {
+    "id": 8,
+    "name": "Güç",
+    "meaning": "Bu kart kaba kuvvetin değil, yumuşak gücün kartıdır. Güç kartında bir aslanı sevgiyle evcilleştiren bir figür görürüz. Kart size içinizdeki vahşi duyguları bastırmak yerine şefkatle yönetmeyi anlatıyor. Sabır, cesaret ve merhamet bugünlerde en büyük silahınız. Zor bir insana ya da zor bir duruma yumuşaklıkla yaklaşırsanız kazanırsınız. Kendinize inanın; düşündüğünüzden çok daha güçlüsünüz.",
+    "past": "Geçmişte büyük bir sınavdan sabrınız ve iç gücünüzle geçtiğinizi görüyorum. Kimse fark etmese de kendinizi aştınız. O deneyim size gerçek gücün sessizlikte olduğunu öğretti.",
+    "present": "Şu an öfkenizi ya da korkunuzu dizginlemeniz gereken bir durumdasınız. Sert tepki vermek yerine sakin kalın. Tatlı dil yılanı deliğinden çıkarır.",
+    "future": "Yaklaşan dönemde iç gücünüz sınanacak ve siz bu sınavdan başı dik çıkacaksınız. Cesaretiniz başkalarına da ilham verecek. Kendinize olan güveniniz katlanarak artacak."
+  },
+  {
+    "id": 9,
+    "name": "Ermiş",
+    "meaning": "Fenerini yakmış, yalnız yürüyen bilge bir yolcu var önünüzde. Ermiş; içe dönüşü, arayışı ve kalabalıktan uzaklaşarak bulunan bilgeliği anlatır. Bu kart size biraz geri çekilmenizi, kendi sesinizi duymanızı öneriyor. Cevaplar dışarıda değil, içinizde bekliyor. Yalnızlık bazen bir kayıp değil, bir armağandır. Kendinize ayıracağınız sessiz zaman size yolunuzu gösterecek.",
+    "past": "Geçmişte kendinizle baş başa kaldığınız, belki de yalnız hissettiğiniz bir dönem görüyorum. O dönem zor olsa da size kim olduğunuzu öğretti. Bugünkü olgunluğunuz o sessizlikten doğdu.",
+    "present": "Şu an kalabalıklardan biraz uzaklaşmaya ihtiyacınız var. Önemli bir kararı başkalarının sesinden arınmış bir zihinle vermelisiniz. Kendinize zaman tanıyın.",
+    "future": "Önünüzde derin bir farkındalık dönemi var. Bir yolculuk, bir öğrenme süreci ya da bilge bir rehber hayatınıza ışık tutacak. Aradığınız cevabı bulacaksınız, ama acele etmeyin."
+  },
+  {
+    "id": 10,
+    "name": "Kader Çarkı",
+    "meaning": "Çark dönüyor ve talih yön değiştiriyor! Kader Çarkı; hayatın döngülerini, şansı ve kaçınılmaz değişimi anlatır. Bu kart çıktığında dengeler yerinden oynar ve beklenmedik kapılar açılır. Düşüşte olan yükselir, durgun olan hareketlenir. Değişime direnmek yerine onunla birlikte dönmeyi deneyin. Unutmayın, hiçbir durum sonsuza dek sürmez.",
+    "past": "Geçmişte hayatınızın akışını birden değiştiren bir dönüm noktası görüyorum. O gün şans ya da kader sizi bambaşka bir yöne savurdu. Bugün o değişimin meyvelerini topluyorsunuz.",
+    "present": "Şu an büyük bir dönüşümün tam ortasındasınız. Olaylar sizin kontrolünüz dışında gelişiyor gibi görünse de akışa güvenin. Şans kapınızı çalıyor, açmayı unutmayın.",
+    "future": "Yakında talihinizin döndüğünü göreceksiniz. Beklemediğiniz bir fırsat ya da tatlı bir tesadüf hayatınızı olumlu yönde değiştirebilir. Hazırlıklı olun, çark sizin için dönüyor."
+  },
+  {
+    "id": 11,
+    "name": "Adalet",
+    "meaning": "Terazinin kefeleri önünüzde. Adalet kartı; dürüstlüğü, dengeyi ve her eylemin bir sonucu olduğunu anlatır. Bu kart size kararlarınızı tarafsız bir gözle tartmanızı söylüyor. Haklı olduğunuz bir konuda hak ettiğinizi alacaksınız. Ama aynı zamanda kendi payınıza düşeni de kabul etmeniz gerekebilir. Doğruluktan şaşmadığınız sürece terazi sizden yana eğilecek.",
+    "past": "Geçmişte verdiğiniz bir kararın ya da yaptığınız bir şeyin sonuçlarını bugün yaşıyorsunuz. Belki haklı çıktığınız bir mesele, belki bir ders. Ne ektiyseniz onu biçiyorsunuz.",
+    "present": "Şu an adil ve dürüst olmanız gereken bir durumdasınız. Resmî işler, sözleşmeler ya da bir anlaşmazlık gündeminizde olabilir. Duygularınızı değil, gerçekleri tartın.",
+    "future": "Önünüzdeki dönemde bir mesele adaletle sonuçlanacak. Bekleyen bir karar, bir imza ya da bir hak yerini bulacak. Dürüst kaldığınız sürece korkmanıza gerek yok."
+  },
+  {
+    "id": 12,
+    "name": "Asılan Adam",
+    "meaning": "Bu kart beklemenin ve teslimiyetin kartıdır. Asılan Adam ters asılı durur ama yüzü huzurludur, çünkü dünyaya başka bir açıdan bakmayı öğrenmiştir. Kart size bir şeyleri zorlamayı bırakmanızı söylüyor. Bazen ilerlemek için durmak, kazanmak için vazgeçmek gerekir. Olaylara farklı bir pencereden baktığınızda yeni bir anlam göreceksiniz. Bu bekleyiş boşuna değil.",
+    "past": "Geçmişte sizi durmaya zorlayan, belki de elinizi kolunuzu bağlayan bir dönem görüyorum. O zaman bir kayıp gibi görünse de size bambaşka bir bakış açısı kazandırdı.",
+    "present": "Şu an işler istediğiniz hızda ilerlemiyor olabilir. Zorlamak yerine bekleyin ve gözlemleyin. Bakış açınızı değiştirdiğinizde çözüm kendiliğinden belirecek.",
+    "future": "Yakında bir şeyden vazgeçmeniz ya da bir süre beklemeniz gerekecek. Bu fedakârlık size sandığınızdan çok daha değerli bir şey kazandıracak. Sabır sizin anahtarınız olacak."
+  },
+  {
+    "id": 13,
+    "name": "Ölüm",
+    "meaning": "Korkmayın; bu kart bir son değil, bir dönüşümün kartıdır. Ölüm kartı, eskinin kapanıp yeninin doğmasını anlatır. Hayatınızda artık size hizmet etmeyen bir şey sona eriyor. Bir alışkanlık, bir ilişki ya da bir düşünce biçimi geride kalabilir. Gitmesine izin verdiğinizde yerine çok daha iyisi gelecek. Her kapanan kapı, yenisi açılsın diye kapanır.",
+    "past": "Geçmişte hayatınızda büyük bir kapanış yaşadığınızı görüyorum. O veda acı verse de sizi yeniden doğurdu. Bugün olduğunuz kişi o dönüşümün eseri.",
+    "present": "Şu an bir dönemi kapatmanın zamanı gelmiş. Tutunmaya çalıştığınız şeyi bırakın; onun görevi bitti. Bırakmak size yeni bir başlangıç için yer açacak.",
+    "future": "Önünüzde köklü bir değişim görüyorum. Bir sayfa kapanacak ve bambaşka bir hikâye başlayacak. Bu değişim başta ürkütücü görünse de sonunda sizi özgürleştirecek."
+  },
+  {
+    "id": 14,
+    "name": "Denge",
+    "meaning": "Ölçünün, sabrın ve uyumun kartı açıldı. Denge kartında iki kap arasında suyu ustalıkla aktaran bir melek görürüz. Bu kart size aşırılıklardan uzak durmayı, orta yolu bulmayı öğütlüyor. Hayatınızdaki farklı parçaları bir araya getirip uyumlu bir bütün yaratabilirsiniz. Acele etmeyin; her şey zamanında ve doğru ölçüde gelecek. İç huzurunuz en büyük rehberiniz olacak.",
+    "past": "Geçmişte uçlar arasında gidip geldiğiniz, sonunda dengeyi bulduğunuz bir dönem görüyorum. Bu deneyim size ölçülü olmanın değerini öğretti. Bugünkü sakinliğiniz oradan geliyor.",
+    "present": "Şu an hayatınızda bir şeyleri dengelemeniz gerekiyor: iş ile dinlenmeyi, vermek ile almayı. Aşırılıklardan kaçının. Küçük ama düzenli adımlar sizi istediğiniz yere taşıyacak.",
+    "future": "Yaklaşan günlerde huzur ve uyum görüyorum. Gerginlikler yatışacak, ilişkileriniz yumuşayacak. Sabırla sürdürdüğünüz uğraşlar sessizce meyvesini verecek."
+  },
+  {
+    "id": 15,
+    "name": "Şeytan",
+    "meaning": "Bu kart zincirlerin ve bağımlılıkların kartıdır. Şeytan, sizi tutsak eden alışkanlıkları, korkuları ya da sağlıksız bağları gösterir. Ama dikkatli bakın: kartta zincirler gevşektir, isterseniz çıkarabilirsiniz. Kart size sizi gerçekten neyin bağladığını sorgulamanızı söylüyor. Bir arzu, bir tutku ya da bir kişi sizi olduğunuzdan küçük hissettiriyor olabilir. Farkına vardığınız anda özgürleşmeye başlarsınız.",
+    "past": "Geçmişte sizi uzun süre esir alan bir alışkanlık, bir ilişki ya da bir korku görüyorum. O bağın izleri hâlâ kararlarınızı etkiliyor olabilir. Artık onu tanıyorsunuz, bu da bir güçtür.",
+    "present": "Şu an sizi tüketen bir şeye fazla bağlanmış olabilirsiniz. Kendinize dürüstçe sorun: Bu bana iyi geliyor mu? Zincir sandığınızdan gevşek, adım atmak sizin elinizde.",
+    "future": "Önünüzde bir cazibe ya da baştan çıkarıcı bir teklif görüyorum. Parıltısına kapılmadan önce bedelini düşünün. Doğru seçimi yaparsanız eski bir bağdan da kurtulacaksınız."
+  },
+  {
+    "id": 16,
+    "name": "Kule",
+    "meaning": "Yıldırım düştü ve kule sarsılıyor! Kule kartı ani değişimi, beklenmedik olayları ve çürük temeller üzerine kurulan şeylerin yıkılışını anlatır. Bu kart ilk bakışta ürkütücü görünür, ama aslında bir uyanıştır. Yıkılan her şey, zaten ayakta kalmaması gereken şeydir. Sarsıntının ardından gerçeği çok daha net göreceksiniz. Enkazın üzerine bu sefer çok daha sağlam bir yapı kuracaksınız.",
+    "past": "Geçmişte sizi derinden sarsan ani bir olay görüyorum. O gün dünyanız başınıza yıkılmış gibi hissettiniz. Ama o yıkım, bugünkü daha güçlü hâlinizin temelini attı.",
+    "present": "Şu an ayağınızın altındaki zemin kayıyor olabilir. Direnmek yerine bırakın; temeli sağlam olmayan şey zaten duramaz. Bu sarsıntı sizi gerçeğe uyandırıyor.",
+    "future": "Yaklaşan günlerde beklenmedik bir gelişme planlarınızı değiştirebilir. Hazırlıklı olun ama korkmayın. Bu ani değişim sizi daha doğru bir yola sokacak."
+  },
+  {
+    "id": 17,
+    "name": "Yıldız",
+    "meaning": "Fırtınadan sonra gökyüzünde parlayan bir yıldız var. Yıldız kartı umudun, iyileşmenin ve ilhamın kartıdır. Zor günlerden geçtiyseniz bu kart size artık şifanın başladığını müjdeliyor. Hayallerinize yeniden inanmanın zamanı geldi. Evren size yol gösteriyor; tek yapmanız gereken başınızı kaldırıp bakmak. İçinizdeki ışık başkalarına da yol olacak.",
+    "past": "Geçmişte karanlık bir dönemden sonra yeniden umut bulduğunuzu görüyorum. O dönemde içinizde yanan küçük ışık sizi ayakta tuttu. O ışık hâlâ sönmedi.",
+    "present": "Şu an iyileşme ve yenilenme dönemindesiniz. Kendinize nazik davranın ve hayallerinize yeniden sarılın. Evren dileklerinizi duyuyor.",
+    "future": "Önünüzde parlak ve umut dolu günler görüyorum. Uzun zamandır dilediğiniz bir şey gerçekleşmeye yaklaşıyor. İnancınızı kaybetmeyin; yıldızınız parlıyor."
+  },
+  {
+    "id": 18,
+    "name": "Ay",
+    "meaning": "Ayın solgun ışığında her şey olduğundan farklı görünür. Ay kartı belirsizliği, yanılsamaları, korkuları ve bilinçaltını anlatır. Bu kart size gördüğünüz her şeye hemen inanmamanızı söylüyor. Bir durum tam olarak göründüğü gibi olmayabilir. Rüyalarınız ve sezgileriniz bu dönemde size önemli ipuçları verecek. Sisin dağılmasını sabırla bekleyin; gerçek, sabahın ışığıyla ortaya çıkacak.",
+    "past": "Geçmişte kafanızın karıştığı, neyin gerçek olduğunu kestiremediğiniz bir dönem görüyorum. O belirsizlik size içgüdülerinize güvenmeyi öğretti. Bazı sorular hâlâ cevabını bekliyor olabilir.",
+    "present": "Şu an bir konuyu tam olarak net göremiyorsunuz. Acele karar vermeyin ve kulaktan dolma bilgilere kanmayın. Sezgileriniz size mantığınızdan daha doğru yol gösterecek.",
+    "future": "Yaklaşan günlerde gizli kalmış bir şey sislerin arasından belirecek. Önce kafa karıştırıcı görünebilir, ama zamanla her şey netleşecek. Korkularınızın sizi yönetmesine izin vermeyin."
+  },
+  {
+    "id": 19,
+    "name": "Güneş",
+    "meaning": "Ne güzel, Güneş kartı açıldı! Bu kart mutluluğun, başarının, neşenin ve aydınlığın kartıdır. Hayatınıza sıcacık bir ışık doğuyor. Çabalarınız takdir görecek, yüzünüz gülecek. Çocuksu bir neşeyle hayatın tadını çıkarmanın tam zamanı. Kartların en parlaklarından biri sizinle; bu enerjiyi çevrenizle de paylaşın.",
+    "past": "Geçmişinizde içinizi ısıtan mutlu bir dönem görüyorum. O günlerin neşesi ve başarısı sizi bugüne taşıdı. O sevinci hatırlamak bile yüzünüzü güldürüyor.",
+    "present": "Şu an hayatınızda güneşli bir dönem yaşıyorsunuz. Başarı, sağlık ve neşe etrafınızda. Kendinizi gösterin, parlamaktan çekinmeyin.",
+    "future": "Önünüzde aydınlık ve sevinç dolu günler görüyorum. Bir başarı, güzel bir haber ya da içten bir mutluluk yolda. Güneş sizin için doğuyor."
+  },
+  {
+    "id": 20,
+    "name": "Mahkeme",
+    "meaning": "Bir çağrı yankılanıyor ve siz uyanıyorsunuz. Mahkeme kartı yeniden doğuşu, hesaplaşmayı ve hayatın sizi daha büyük bir amaca çağırmasını anlatır. Geçmişe dürüstçe bakıp ondan ders çıkarmanın zamanı geldi. Kendinizi affedin, başkalarını affedin ve hafifleyin. İçinizdeki ses size gerçek yolunuzu fısıldıyor. Bu çağrıya kulak verirseniz bambaşka bir sayfa açılacak.",
+    "past": "Geçmişte hayatınızı gözden geçirdiğiniz, önemli bir hesaplaşma yaşadığınız bir dönem görüyorum. O dönemde verdiğiniz karar sizi yeniden doğurdu. O uyanışın etkisi hâlâ sürüyor.",
+    "present": "Şu an önemli bir karar ya da bir değerlendirme anındasınız. Geçmişin yükünü bırakıp kendinizi affedin. İçinizden gelen çağrıya cevap vermenin zamanı geldi.",
+    "future": "Yakında hayatınızda bir uyanış yaşayacaksınız. Uzun zamandır beklediğiniz bir haber, bir sonuç ya da ikinci bir şans geliyor. Bu kez fırsatı iki elinizle tutun."
+  },
+  {
+    "id": 21,
+    "name": "Dünya",
+    "meaning": "Döngü tamamlandı ve dünya ayaklarınızın altında. Dünya kartı başarıyı, bütünlüğü ve uzun bir yolculuğun mutlu sonunu anlatır. Emekleriniz karşılığını buldu, bir hedefe ulaştınız. Bu kart size kendinizle gurur duymanızı söylüyor. Bir dönem tamamlanırken yenisi için de kapı aralanıyor. Bu zafer anının tadını çıkarın; onu hak ettiniz.",
+    "past": "Geçmişte önemli bir hedefe ulaştığınızı, bir dönemi başarıyla tamamladığınızı görüyorum. O başarı size bugünkü huzurunuzu ve özgüveninizi verdi.",
+    "present": "Şu an bir şeyleri tamamlamak üzeresiniz ve sonuç sizi mutlu edecek. Emeğinizin meyvelerini toplama zamanı. Kendinizi takdir edin.",
+    "future": "Önünüzde bir tamamlanma ve büyük bir tatmin görüyorum. Bir hedef gerçekleşecek, belki de uzak diyarlara bir yolculuk sizi bekliyor. Dünya size kapılarını açıyor."
+  }
+]

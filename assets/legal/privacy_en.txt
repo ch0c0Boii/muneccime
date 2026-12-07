@@ -1,0 +1,21 @@
+Last updated: 4 December 2026
+
+MüneccimE is a horoscope and tarot app made by a student team, for entertainment only. This text explains what we store and why.
+
+What we collect
+• Full name: to greet you on your profile.
+• Email address: so you can sign in and reset your password.
+• Birth date: to work out your zodiac sign.
+• Tarot readings you save: only the card numbers, their positions and the date.
+• Your daily tarot count: for the limit of 3 readings a day, only today's date and how many readings you drew.
+We never see your password; Firebase stores it securely.
+Your language choice is kept only on your phone.
+
+Where it is stored
+Your data is stored in Google Firebase (Authentication and Cloud Firestore). Security rules make sure each user can see only their own data.
+
+How it is used
+Your data is used only to run the app. It is not sold, not used for advertising and not shared with third parties.
+
+Deleting your data
+You can delete your account at any time under Settings > Delete account. This permanently removes your profile, all saved readings and your account; it cannot be undone.

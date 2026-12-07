@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppColors.night: icon background and the screen shown while the
+         app starts, so there is no white flash before the first frame. -->
+    <color name="ic_launcher_background">#140B24</color>
+    <color name="night">#140B24</color>
+</resources>

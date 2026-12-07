@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "443579911298",
+    "project_id": "horoscopeapp-11166",
+    "storage_bucket": "horoscopeapp-11166.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:443579911298:android:1925bc045bf10cbbb0389b",
+        "android_client_info": {
+          "package_name": "com.agalar.horoscopeagalar"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG3K12I-_2LWbV7mF5DijXR7vw4ycIBMs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
